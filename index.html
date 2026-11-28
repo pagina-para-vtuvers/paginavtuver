@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELOUSMAREE | Sitio CREADO POR CHARCHAR226</title>
+    <style>
+        /* Estilos generales (CSS) */
+        :root {
+            --color-fondo: #0f0c29;
+            --color-tarjeta: #1c1938;
+            --color-primario: #ff2a85; /* Rosa neón */
+            --color-secundario: #00f0ff; /* Cian neón */
+            --color-texto: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: var(--color-texto);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            padding: 60px 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 2px solid var(--color-primario);
+        }
+
+        /* Espacio para el Avatar */
+        .avatar {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid var(--color-secundario);
+            box-shadow: 0 0 20px var(--color-secundario);
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin: 10px 0;
+            text-shadow: 0 0 10px var(--color-primario);
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            color: #d1d1e9;
+            margin-bottom: 25px;
+        }
+
+        /* Botones de Redes Sociales */
+        .redes {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: white;
+            background-color: var(--color-primario);
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px var(--color-primario);
+        }
+
+        .btn-secundario {
+            background-color: transparent;
+            border: 2px solid var(--color-secundario);
+        }
+
+        .btn-secundario:hover {
+            background-color: var(--color-secundario);
+            color: #0f0c29;
+            box-shadow: 0 0 15px var(--color-secundario);
+        }
+
+        /* Contenedor principal */
+        .contenedor {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .tarjeta {
+            background-color: var(--color-tarjeta);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            color: var(--color-secundario);
+            margin-top: 0;
+        }
+
+        /* Tabla de Horarios */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            color: var(--color-primario);
+        }
+
+        footer {
+            padding: 20px;
+            font-size: 0.9em;
+            color: #888;
+            background: rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO Y PRESENTACIÓN -->
+    <header>
+        <!-- Reemplaza el link de 'src' con la imagen de tu modelo VTuber -->
+        <img src="imagen.png.jpg" alt="Avatar VTuber" class="avatar">
+        <h1>✨lUNEEPOP ✨</h1>
+         <p class="tagline">¡Hola humanos! Soy una entidad digital lista para jugar, cantar y pasarla genial.</p>
+        
+        <div class="redes">
+            <a href="https://twitch.tv" target="_blank" class="btn">🟣 Ver en Twitch</a>
+            <a href="https://youtube.com" target="_blank" class="btn">🔴 YouTube</a>
+            <a href="https://x.com" target="_blank" class="btn btn-secundario">🐦 X / Twitter</a>
+            <a href="https://discord.com" target="_blank" class="btn btn-secundario">💬 Discord</a>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor">
+
+        <!-- SECCIÓN DE LORE / SOBRE MÍ -->
+        <section class="tarjeta">
+            <h2>📖 Mi Historia (Lore)</h2>
+            <p>Aquí puedes escribir la historia de tu personaje. Por ejemplo: <em>"Vengo de una galaxia lejana donde los videojuegos son la fuente principal de energía. Aterricé en la Tierra para hacer amigos y conquistar el mundo del streaming."</em></p>
+            <p><strong>Gustos:</strong> Juegos de terror, ramen picante, anime retro.<br>
+               <strong>Hashtags:</strong> #ArteVTuber #ClipsVTuber #EnVivo</p>
+        </section>
+
+        <!-- SECCIÓN DE HORARIOS -->
+        <section class="tarjeta">
+            <h2>📅 Horario de Streams</h2>
+            <table>
+                <tr>
+                    <th>Día</th>
+                    <th>Actividad</th>
+                    <th>Hora (CDMX)</th>
+                </tr>
+                <tr>
+                    <td>Lunes</td>
+                    <td>Charlando y reaccionando</td>
+                    <td>7:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>Noche de Juegos Indie / Terror</td>
+                    <td>8:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td>Karaoke / Jugando con subs</td>
+                    <td>8:30 PM</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CRÉDITOS DEL MODELO -->
+        <section class="tarjeta">
+            <h2>🎨 Créditos</h2>
+            <p><strong>Diseño y Arte (Mama):</strong> @NombreDelArtista</p>
+            <p><strong>Rigging Live2D (Papa):</strong> @NombreDelRigger</p>
+            <p><strong>Overlays y Alertas:</strong> @Diseñador</p>
+        </section>
+
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>✨VELOUSMAREE. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
