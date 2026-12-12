@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloursmaee ✨</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #181b42;
+            color: white;
+        }
+
+        /* === SECCIÓN DE INICIO === */
+        .inicio {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .avatar-circulo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid #47d8ff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ffd97d;
+            margin-bottom: 15px;
+        }
+
+        .descripcion {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .botones-redes {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .boton-red {
+            padding: 12px 22px;
+            border-radius: 30px;
+            border: 2px solid #47d8ff;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* === SECCIONES GENERALES === */
+        .seccion {
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(71, 216, 255, 0.15);
+            padding: 30px;
+            border-radius: 20px;
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #ffd97d;
+            margin-bottom: 20px;
+        }
+
+        /* === ESTILOS DEL CALENDARIO === */
+        .contenedor-horario {
+            display: flex;
+            background: linear-gradient(135deg, #2b5876, #4e4376);
+            border-radius: 20px;
+            padding: 20px;
+            width: 100%;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .columna-personaje {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            min-width: 220px;
+        }
+
+        .titulo-vtuber {
+            color: #ff4b7d;
+            text-shadow: 2px 2px 0px #fff;
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .imagen-avatar {
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .columna-calendario {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            min-width: 300px;
+        }
+
+        .dias-semana, .cuadricula {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 8px;
+        }
+
+        .cabecera {
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            padding: 8px 4px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+        }
+
+        .verde { background-color: #2e8b57; }
+        .rojo { background-color: #d9534f; }
+
+        .cuadricula {
+            margin-top: 8px;
+        }
+
+        .dia-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            min-height: 85px;
+            padding: 6px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .dia-card.vacio {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .dia-card.especial {
+            background-color: #ffdde1;
+            border: 2px solid #ff4b7d;
+        }
+
+        .dia-card.libre {
+            background-color: #c7e9ff;
+        }
+
+        .numero {
+            position: absolute;
+            top: 5px;
+            left: 7px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .actividad {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #222;
+            margin-top: 10px;
+        }
+
+        .titulo-especial {
+            color: white;
+            text-align: right;
+            font-size: 1.8rem;
+            margin-top: 15px;
+            font-style: italic;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #cccccc;
+        }
+    </style>
+</head>
+<body>
+    <!-- INICIO -->
+    <div class="inicio">
+        <img src="avatar.png" alt="Avatar Veloursmaee" class="avatar-circulo">
+        <h1>✨ velourmaree ✨</h1>
+        <p class="descripcion">¡Hola humanos! Soy una entidad digital lista para jugar, cantar y pasarla genial.</p>
+        <div class="botones-redes">
+            <a href="#" class="boton-red">YouTube</a>
+            <a href="#" class="boton-red">Twitch</a>
+            <a href="#" class="boton-red">X / Twitter</a>
+            <a href="#" class="boton-red">TikTok</a>
+            <a href="#" class="boton-red">Discord</a>
+        </div>
+    </div>
+
+    <!-- LORE -->
+    <div class="seccion">
+        <h2>📖 Mi Historia (Lore)</h2>
+        <p>Aquí puedes escribir la historia de tu personaje. Por ejemplo: "Vengo de una galaxia lejana donde los videojuegos son la fuente principal de energía. Aterricé en la Tierra para hacer amigos y conquistar el mundo del streaming."</p>
+    </div>
+
+    <!-- CALENDARIO DE STREAMS -->
+    <div class="seccion">
+        <h2>📅 Horario de Streams ✨</h2>
+        <div class="contenedor-horario">
+            <div class="columna-personaje">
+                <h1 class="titulo-vtuber">Veloursmaee</h1>
+                <img src="personaje.png" alt="Avatar VTuber" class="imagen-avatar">
+            </div>
+
+            <div class="columna-calendario">
+                <div class="dias-semana">
+                    <div class="cabecera verde">DOMINGO</div>
+                    <div class="cabecera rojo">LUNES</div>
+                    <div class="cabecera verde">MARTES</div>
+                    <div class="cabecera rojo">MIÉRCOLES</div>
+                    <div class="cabecera verde">JUEVES</div>
+                    <div class="cabecera rojo">VIERNES</div>
+                    <div class="cabecera verde">SÁBADO</div>
+                </div>
+
+                <div id="cuadricula-dias" class="cuadricula"></div>
+                
+                <h2 class="titulo-especial">Especial del Mes</h2>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Veloursmaee | Regalo de Navidad especial 🎁</p>
+    </footer>
+
+    <script>
+        // =========================================================
+        // 🎁 AQUÍ ES DONDE ELLA EDITA DESDE GITHUB 🎁
+        // NO TOCAR NADA MÁS DE ARRIBA NI DE ABAJO
+        // TIPOS: "vacio" , "normal" , "especial" , "libre"
+        // =========================================================
+        const eventos = [
+            { dia: "", texto: "", tipo: "vacio" },
+            { dia: "", texto: "", tipo: "vacio" },
+            { dia: "1", texto: "Árbol de Navidad Virtual", tipo: "especial" },
+            { dia: "2", texto: "Stream Normal", tipo: "normal" },
+            { dia: "3", texto: "Metas para Elfa", tipo: "especial" },
+            { dia: "4", texto: "Stream Normal", tipo: "normal" },
+            { dia: "5", texto: "IRL Sorpresa", tipo: "especial" },
+            { dia: "6", texto: "Descanso", tipo: "libre" },
+            { dia: "7", texto: "Ver un Anime", tipo: "normal" }
+        ];
+        // =========================================================
+
+        const contenedor = document.getElementById('cuadricula-dias');
+        eventos.forEach(evento => {
+            const cuadro = document.createElement('div');
+            cuadro.className = `dia-card ${evento.tipo}`;
+            
+            if (evento.tipo !== 'vacio') {
+                cuadro.innerHTML = `
+                  <span class="numero">${evento.dia}</span>
+                  <p class="actividad">${evento.tipo === 'libre' ? '💤' : evento.texto}</p>
+                `;
+            }
+            contenedor.appendChild(cuadro);
+        });
+    </script>
+</body>
+</html>
